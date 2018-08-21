@@ -1,7 +1,5 @@
 Welcome to the Angstrom wiki!
 
-C
-
+* Christian Robinson
 * Frank
-
-S
+* Stanton
