@@ -30,6 +30,9 @@ C2: drinkycrowbarsavannah@gmail.com <br/>
 C3: hashtagpizza-official@gmail.com <br/> <br/> 
 
 ## Client Personas
+C1: Foreign couple from Ontario, Canada, Joe and Samantha, always loved the beach and always dreamed about opening their own beach hotel business, and a vexation of the cold and of retirement boredom gave the couple the drive to do it. With both their children long since independent, the Ontario natives decided to relocate to their son's current area of residence, Hilton Head Island, South Carolina. Their son, Joshua, in the aims of helping his parents kickstart their new business, recommended them purchasing POS-Plus as an affordable way and easy to integrate a POS system into their business. 
+
+C2: Roomates Sam
 
 # FAQ (Facts and Questions)
 Q1: "What is your name?"<br/>
