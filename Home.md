@@ -34,6 +34,8 @@ C1: Foreign couple from Ontario, Canada, Joe and Samantha, always loved the beac
 
 C2: Roommates Sam and Pedro have always been fascinated with the Drinky Crow Show whose old re-runs frequently droned on in the back of their Fraternity parties at UGA. One day after a wild, kegger the pair 'felt lucky' and bought a scratch-off ticket. Lo-and-behold Sam and Pedro had come into possession of a small fortune of $75000 USD that night. After College, the Savannah-natives felt the inclination to come back home in the hopes of starting their own bar in downtown Savannah with the small fortune they had amassed. In commemoration of the adult swim classic that characterized their fateful night. Freinds, Sam and Pedro dubbed their new business the "Drinky Crow Bar". The Drink Crow Bar on downtown River Street has existed for a little over a month now, and the issue of inventory management has led the two entrepreneurs to establish a subscription with POS-Plus Co.
 
+C3: Kelly RichBucks comes from a long line of influential members in Georgian politics. Her father Samuel Richbucks felt it was time for Kelly to get her start of independence by managing her first business, as he had done in the past at her age. Equipped with a small loan of $1000000 USD, Kelly saw it fit that her first entrepreneurial investment be in erecting a pizza shop. Enlightened with the 'bestest' moniker for a pizza shop, in August of 2017 Kelly opened "#pizza" in downtown Atlanta, Georgia. Kelly chose to establish a subscription with POS-Plus because she was very intrigued by POS-Plus's module user interface.
+
 
 # FAQ (Facts and Questions)
 Q1: "What is your name?"<br/>
