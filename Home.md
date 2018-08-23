@@ -17,25 +17,26 @@ POS-Plus (Point-of-Sale Plus)
 ### Company Name
 ### Contact Info
 
+
 ## Client Personas
 
 # FAQ (Facts and Questions)
-Q1: "What is your name?"
+Q1: "What is your name?"<br/>
 A1: Our company's name is POS-Plus (Point-of-Sale Plus)
 
-Q2: "How will you, the customer, be able to reach us?"
+Q2: "How will you, the customer, be able to reach us?"<br/>
 A2: You can reach us primarily through email, where our staff will get back to you as promptly as possible, which is typically within 1 business day. We also have video and phone call customer support set up if you find yourself in need of a more personal response or direct support. In addition to these avenues, we also send one of our contracted staff to your business's location during the initial installation period. During these 48-hours a staff member will be fully accessible to you.
 
-Q3: "For how long can you, the customer, expect support for your newly installed POS-Plus system?"
+Q3: "For how long can you, the customer, expect support for your newly installed POS-Plus system?"<br/>
 A3: Anytime. From the time of purchase, POS-Plus customer service and technical support are included in the subscription package that comes with the POS-Plus service. During any time that the customer possesses an active subscription to our service, the customer can submit any service request through our email and call facilities. In this case, our technical support staff will typically respond to the said request within 1 business day.
 
-Q4: "How will the customer be charged for the services provided by POS-Plus?"
+Q4: "How will the customer be charged for the services provided by POS-Plus?"<br/>
 A4: POS-Plus employs a subscription-based model of business for the utilization of its services. Clientele will be charged once initially for $1000 USD for primary installation and setup, and then again once every month for $250 USD for maintenance and support fees.
 
-Q5: "How will POS-Plus benefit you, the customer, and your business?"
+Q5: "How will POS-Plus benefit you, the customer, and your business?"<br/>
 A5: POS-Plus provides our clientele with a fully customizable and easily intelligible POS interface. Its customers will be able to easily customize their own business's inventory through the use of our own original spreadsheet application. Our software is affordable. POS-Plus makes the process of setting up your own business very streamlined and efficient and extends this efficiency to inventory updates. Our modular user-interface makes management and maintenance processes fully visual as well. Take the template we provide and manually log your inventory by item through our application. It's just that simple."
 
-Q6: "Why should I upgrade my business with a POS system in general?"
+Q6: "Why should I upgrade my business with a POS system in general?"<br/>
 A6: "POS systems eliminate the inefficiency of human-error from your business. If you, the customer, find yourself dissatisfied with the vulnerability to security or the time cost of managing transactions through paper records and manual calculations then a POS system is the logical upgrade. So longer do excessive time and effort need to be expended to managing and filing the physical records of your business's transactions or the organizing of your inventory. A POS system is a reliable alternative to the old way of running a business." 
 
 # Logs
