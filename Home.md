@@ -67,32 +67,32 @@ A6: "POS systems eliminate the inefficiency of human-error from your business. I
 ## Personal Logs
 
 ### Christian Robinson
-8-18-18
+8-18-18 <br/>
 Research: SQL integration in a Java program
-8-23-2018
+8-23-2018 <br/>
 Accomplished: Designed a schematic for our project's functional GUI interface.
 
 
 ### Frank
-8-16-2018
+8-16-2018 <br/>
 Research: Commercial designs for POS systems and proprietary business models.
-8-23-2018
+8-23-2018 <br/>
 Accomplished: Designed a schematic for our project's functional GUI interface.
 
 ### Stanton
-8-18-2018
+8-18-2018 <br/>
 Research: Benefits of using MySQL and PHP in developing the web-based component to our project.
-8-23-2018
+8-23-2018 <br/>
 Accomplished: Finalized changes on our group's wiki page.
 
 ## Group Log
 
-8-16-18
+8-16-18 <br/>
 Meeting: Discussed project ideas. Created a group and group repository on Github.
 
-8-21-18
+8-21-18 <br/>
 Meeting: Discussed project ideas.
 
-8-23-2018
+8-23-2018 <br/>
 Meeting: Discussed project ideas. Finished our group's wiki page.
 
