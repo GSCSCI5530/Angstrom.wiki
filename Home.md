@@ -38,7 +38,7 @@ C2: Roommates Sam and Pedro have always been fascinated with the Drinky Crow Sho
 
 ![Drink Crow Bar; "What's on Tap?"](https://cdn.pixabay.com/photo/2013/11/12/01/29/bar-209148_960_720.jpg)
 
-C3: Kelly RichBucks comes from a long line of influential members in Georgian politics. Her father Samuel Richbucks felt it was time for Kelly to get her start of independence by managing her first business, as he had done in the past at her age. Equipped with a small loan of $1000000 USD, Kelly saw it fit that her first entrepreneurial investment be in erecting a pizza shop. Enlightened with the 'bestest' moniker for a pizza shop, in August of 2017 Kelly opened "#pizza" in downtown Atlanta, Georgia. Kelly chose to establish a subscription with POS-Plus because she was very intrigued by POS-Plus's module user interface.
+C3: Kelly RichBucks comes from a long line of influential members in Georgian politics. Her father Samuel Richbucks felt it was time for Kelly to get her start of independence by managing her first business, as he had done in the past at her age. Equipped with a small loan of $1000000 USD, Kelly saw it fit that her first entrepreneurial investment be erecting a pizza shop. Enlightened with the 'actual bestest' moniker for a pizza shop, in August of 2017 Kelly opened "#pizza" in downtown Atlanta, Georgia. Kelly chose to establish a subscription with POS-Plus because she was very intrigued by POS-Plus's module user interface.
 
 ![Mom and Pop Hotel; "A shot of the beach"](https://cdn.pixabay.com/photo/2015/08/16/22/48/south-beach-891778_960_720.jpg)
 
@@ -68,16 +68,31 @@ A6: "POS systems eliminate the inefficiency of human-error from your business. I
 
 ### Christian Robinson
 8-18-18
-Research: SQL intergration in a Java program
+Research: SQL integration in a Java program
+8-23-2018
+Accomplished: Designed a schematic for our project's functional GUI interface.
+
 
 ### Frank
+8-16-2018
+Research: Commercial designs for POS systems and proprietary business models.
+8-23-2018
+Accomplished: Designed a schematic for our project's functional GUI interface.
 
 ### Stanton
+8-18-2018
+Research: Benefits of using MySQL and PHP in developing the web-based component to our project.
+8-23-2018
+Accomplished: Finalized changes on our group's wiki page.
 
 ## Group Log
 
 8-16-18
-Meeting: Discussed project ideas.
+Meeting: Discussed project ideas. Created a group and group repository on Github.
 
 8-21-18
-Meeting: 
+Meeting: Discussed project ideas.
+
+8-23-2018
+Meeting: Discussed project ideas. Finished our group's wiki page.
+
