@@ -11,11 +11,24 @@ POS-Plus includes a fully customizable and visual user-interface through the pru
 POS-Plus (Point-of-Sale Plus)
 
 ## Primary Contacts
-
+Client 1: C1, Client 2: C2, Client 3: C3;
 ### Name
+C1: Joe and Samantha
+C2: Sam and Pedro
+C3: Kelly Richbucks
 ### Title
+C1: Company Owners
+C2: Company Owners
+C3: Company Owner
 ### Company Name
+C1: Mom and Pop Hotel
+C2: The Drinky Crow Bar 
+C3: #pizza
 ### Contact Info
+C1: momandpophotel-official@gmail.com
+C2: drinkycrowbarsavannah@gmail.com
+C3: hashtagpizza-official@gmail.com
+
 
 
 ## Client Personas
