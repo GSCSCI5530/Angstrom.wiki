@@ -25,16 +25,22 @@ C1: Mom and Pop Hotel <br/>
 C2: The Drinky Crow Bar <br/>
 C3: #pizza
 ### Contact Info
-C1: momandpophotel-official@gmail.com <br/>
-C2: drinkycrowbarsavannah@gmail.com <br/>
-C3: hashtagpizza-official@gmail.com <br/> <br/> 
+C1: momandpophotel-official@gmail.com; Hilton Head Island, South Carolina <br/>
+C2: drinkycrowbarsavannah@gmail.com; River Street, Savannah, Georgia <br/>
+C3: hashtagpizza-official@gmail.com; Atlanta, Georgia <br/> <br/> 
 
 ## Client Personas
 C1: Foreign couple from Ontario, Canada, Joe and Samantha, always loved the beach and always dreamed about opening their own beach hotel business, and a vexation of the cold and of retirement boredom gave the couple the drive to do it. With both their children long since independent, the Ontario natives decided to relocate to their son's current area of residence, Hilton Head Island, South Carolina. Their son, Joshua, in the aims of helping his parents kickstart their new business, recommended them purchasing POS-Plus as an affordable way and easy to integrate a POS system into their business. 
 
+![#pizza's pizza](https://cdn.pixabay.com/photo/2017/05/05/16/42/session-2287673_960_720.jpg)
+
 C2: Roommates Sam and Pedro have always been fascinated with the Drinky Crow Show whose old re-runs frequently droned on in the back of their Fraternity parties at UGA. One day after a wild, kegger the pair 'felt lucky' and bought a scratch-off ticket. Lo-and-behold Sam and Pedro had come into possession of a small fortune of $75000 USD that night. After College, the Savannah-natives felt the inclination to come back home in the hopes of starting their own bar in downtown Savannah with the small fortune they had amassed. In commemoration of the adult swim classic that characterized their fateful night. Freinds, Sam and Pedro dubbed their new business the "Drinky Crow Bar". The Drink Crow Bar on downtown River Street has existed for a little over a month now, and the issue of inventory management has led the two entrepreneurs to establish a subscription with POS-Plus Co.
 
+![Drink Crow Bar; "What's on Tap?"](https://cdn.pixabay.com/photo/2013/11/12/01/29/bar-209148_960_720.jpg)
+
 C3: Kelly RichBucks comes from a long line of influential members in Georgian politics. Her father Samuel Richbucks felt it was time for Kelly to get her start of independence by managing her first business, as he had done in the past at her age. Equipped with a small loan of $1000000 USD, Kelly saw it fit that her first entrepreneurial investment be in erecting a pizza shop. Enlightened with the 'bestest' moniker for a pizza shop, in August of 2017 Kelly opened "#pizza" in downtown Atlanta, Georgia. Kelly chose to establish a subscription with POS-Plus because she was very intrigued by POS-Plus's module user interface.
+
+![Mom and Pop Hotel; "A shot of the beach"](https://cdn.pixabay.com/photo/2015/08/16/22/48/south-beach-891778_960_720.jpg)
 
 
 # FAQ (Facts and Questions)
