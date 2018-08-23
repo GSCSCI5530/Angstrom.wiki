@@ -13,23 +13,21 @@ POS-Plus (Point-of-Sale Plus)
 ## Primary Contacts
 Client 1: C1, Client 2: C2, Client 3: C3;
 ### Name
-C1: Joe and Samantha
-C2: Sam and Pedro
-C3: Kelly Richbucks
+C1: Joe and Samantha <br/>
+C2: Sam and Pedro <br/>
+C3: Kelly Richbucks <br/>
 ### Title
-C1: Company Owners
-C2: Company Owners
-C3: Company Owner
+C1: Company Owners <br/>
+C2: Company Owners <br/>
+C3: Company Owner <br/>
 ### Company Name
-C1: Mom and Pop Hotel
-C2: The Drinky Crow Bar 
+C1: Mom and Pop Hotel <br/>
+C2: The Drinky Crow Bar <br/>
 C3: #pizza
 ### Contact Info
-C1: momandpophotel-official@gmail.com
-C2: drinkycrowbarsavannah@gmail.com
-C3: hashtagpizza-official@gmail.com
-
-
+C1: momandpophotel-official@gmail.com <br/>
+C2: drinkycrowbarsavannah@gmail.com <br/>
+C3: hashtagpizza-official@gmail.com <br/> <br/> <br/>
 
 ## Client Personas
 
