@@ -27,7 +27,7 @@ C3: #pizza
 ### Contact Info
 C1: momandpophotel-official@gmail.com <br/>
 C2: drinkycrowbarsavannah@gmail.com <br/>
-C3: hashtagpizza-official@gmail.com <br/> <br/> <br/>
+C3: hashtagpizza-official@gmail.com <br/> <br/> 
 
 ## Client Personas
 
