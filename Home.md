@@ -69,6 +69,7 @@ A6: "POS systems eliminate the inefficiency of human-error from your business. I
 ### Christian Robinson
 8-18-18 <br/>
 Research: SQL integration in a Java program <br/>
+
 8-23-2018 <br/>
 Accomplished: Designed a schematic for our project's functional GUI interface.
 
@@ -76,12 +77,14 @@ Accomplished: Designed a schematic for our project's functional GUI interface.
 ### Frank
 8-16-2018 <br/>
 Research: Commercial designs for POS systems and proprietary business models. <br/>
+
 8-23-2018 <br/>
 Accomplished: Designed a schematic for our project's functional GUI interface.
 
 ### Stanton
 8-18-2018 <br/>
 Research: Benefits of using MySQL and PHP in developing the web-based component to our project. <br/>
+
 8-23-2018 <br/>
 Accomplished: Finalized changes on our group's wiki page.
 
