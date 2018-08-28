@@ -1,12 +1,14 @@
-# Modular System
+# Modular Components
 
-# Spread Sheet Logger
+# Integrated Functionality
+(Our POS System is a sales and transaction tool, shift management system, and a inventory management system) 
 
-# Web-based Support and Updates
+# User-Restricted Features
 
-# Customizable Selections
+# Supplementary Widgets
+(Calculator tools, county tax updater ...)
 
-# Visual Components
+# Fully Customizable Visual Components
 <br/>
 <br/>
 <br/>
