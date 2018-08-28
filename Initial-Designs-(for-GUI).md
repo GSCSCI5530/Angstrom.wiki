@@ -8,4 +8,4 @@
 
 # Visual Components
 
-[[Link Text | Home]]
+[[Home Page | Home]]
