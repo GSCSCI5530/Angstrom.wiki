@@ -7,10 +7,10 @@
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.36.jpg]]<br/>
 *The data entry spreadsheet illustrates one of the core features that our POS system provides, inventory management*
 # User-Restricted Features
-(There are several levels of user permissions that are integrated within our POS system that limit the number of features every user logged into the system can access. Only the system administrator has full access to the entire functionality of the POS system. The number of features available to a particular user can be adjusted freely or any time the system administrator. User permission can also be adjusted by the system administrator.) 
+(There are several levels of user permissions that are integrated within our POS system that limit the number of features every user logged into the system can access. Only the system administrator has full access to the entire functionality of the POS system. The number of features available to a particular user can be adjusted freely and any time by the system administrator. Individual user permissions can also be adjusted by the system administrator.) 
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.41.59.jpg]] <br/> [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.15.jpg]] <br/>
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.24.jpg]] <br/>
-**
+*The options screen illustrates our user permissions system at work. One user has fewer accessible options than the other. User permissions are specific to the individual and by their position within the business*
 # Supplementary Widgets
 (Calculator tools, county tax updater ...)
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.43.jpg]]
