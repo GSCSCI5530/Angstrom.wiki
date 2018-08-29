@@ -5,6 +5,7 @@
 # Integrated Functionality
 (Our POS System, at its core, provides a sales and transaction tool, shift management system, and an inventory management system. The prominence and essentialism of each the system's base function can themselves be scaled, but, at a minimum, our system will always provide these core functions. In addition to providing these core functions, our system can be customized to provide even more functionality and seamlessly connects each functional component.) 
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.36.jpg]]<br/>
+*The data entry spreadsheet illustrates one of the core features that our POS system provides, inventory management*
 # User-Restricted Features
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.41.59.jpg]] <br/> [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.15.jpg]] <br/>
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.24.jpg]] <br/>
