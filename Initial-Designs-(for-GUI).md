@@ -4,7 +4,8 @@
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
 
 # User-Restricted Features
-[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.41.59.jpg]] [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.15.jpg]]
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.41.59.jpg]] <br/> [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.15.jpg]] <br/>
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.24.jpg]] <br/>
 # Supplementary Widgets
 (Calculator tools, county tax updater ...)
 
