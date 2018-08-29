@@ -1,5 +1,5 @@
 # Modular Components
-
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.58.jpg]]
 # Integrated Functionality
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.36.jpg]]
@@ -9,9 +9,8 @@
 # Supplementary Widgets
 (Calculator tools, county tax updater ...)
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.43.jpg]]
-
-
 # Fully Customizable Visual Components
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.50.jpg]]
 <br/>
 <br/>
 <br/>
