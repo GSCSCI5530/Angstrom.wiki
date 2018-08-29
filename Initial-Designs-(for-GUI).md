@@ -1,5 +1,5 @@
 # Modular Components
-(The programs of our POS system must at a minimum satisfy its base functionality; however, there are several ways to satisfy the system's functions. Our POS system gives the user options in carrying out the basic functions of the system in addition to providing further functionality by offering several options of customizable visual modules that can be mix-and-matched at the user's discretion to accomplish integral tasks.)
+(The programs of our POS system must at a minimum satisfy its base functionality; however, there are several ways to satisfy the system's functionality. Our POS system gives the user options in carrying out the basic functions of the system in addition to providing further functionality by offering several options of customizable visual modules that can be mix-and-matched at the user's discretion to accomplish integral tasks.)
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.58.jpg]]
 # Integrated Functionality
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
