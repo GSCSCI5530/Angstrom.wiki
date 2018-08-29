@@ -1,5 +1,5 @@
 # Modular Components
-[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.58.jpg | Log-Screen and Full Employee Schedule Modules]]
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.58.jpg | alt=Log-Screen and Full Employee Schedule Modules]]
 # Integrated Functionality
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.36.jpg]]
