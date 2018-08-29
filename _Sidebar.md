@@ -1,3 +1,4 @@
+# [[FAQ (Facts and Questions)|https://github.com/GSCSCI5530/Angstrom/wiki#faq-facts-and-questions]]\
 # Logs
 [[Chris Robinson Log|https://github.com/GSCSCI5530/Angstrom/wiki#christian-robinson]]\
 [[Stanton Dobson Log|https://github.com/GSCSCI5530/Angstrom/wiki#stanton]]\
