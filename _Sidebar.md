@@ -1,5 +1,5 @@
 # Wiki
-[[Project Description|https://github.com/GSCSCI5530/Angstrom/Angstrom-wiki#project-description]]\
+[[Project Description|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#project-description]]\
 [[Project Title|https://github.com/GSCSCI5530/Angstrom/Angstrom-wiki#project-title]]\
 [[Primary Contacts|https://github.com/GSCSCI5530/Angstrom/Angstrom-wiki#primary-contacts]]\
 [[Client Personas|https://github.com/GSCSCI5530/Angstrom/Angstrom-wiki#client-personas]]\
