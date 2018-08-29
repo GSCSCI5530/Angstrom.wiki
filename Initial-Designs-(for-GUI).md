@@ -2,7 +2,7 @@
 
 # Integrated Functionality
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
-![](https://pasteboard.co/HBl1VrN.jpg)
+![](https://imagebin.ca/v/4Do1oduQyteE)
 # User-Restricted Features
 
 # Supplementary Widgets
