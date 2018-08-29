@@ -8,6 +8,7 @@
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.24.jpg]] <br/>
 # Supplementary Widgets
 (Calculator tools, county tax updater ...)
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.36.jpg]]
 
 # Fully Customizable Visual Components
 <br/>
