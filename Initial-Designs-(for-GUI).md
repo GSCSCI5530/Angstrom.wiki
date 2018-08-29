@@ -1,4 +1,4 @@
-**Blah**
+*Blah*
 # Modular Components
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.58.jpg]]
 # Integrated Functionality
