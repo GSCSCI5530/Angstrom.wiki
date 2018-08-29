@@ -2,9 +2,9 @@
 
 # Integrated Functionality
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
-[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.41.59.jpg]]
-# User-Restricted Features
 
+# User-Restricted Features
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.41.59.jpg]] [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.15.jpg]]
 # Supplementary Widgets
 (Calculator tools, county tax updater ...)
 
