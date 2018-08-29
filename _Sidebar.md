@@ -1,3 +1,3 @@
-[[Chris Robinson Personal Log|Chris Robinson]]\
-[[Stanton Dobson Personal Log|Stanton Dobson]]\
-[[Frank MacDonald Personal Log|Frank MacDonald]]\
+[[Chris Robinson Log|Chris Robinson]]\
+[[Stanton Dobson Log|Stanton Dobson]]\
+[[Frank MacDonald Log|Frank MacDonald]]
