@@ -1,7 +1,7 @@
 Welcome to the Angstrom wiki!
 
-* Christian Robinson (Assistant Programmer)
-* Frank McDonald (CEO, posplus@gmail.com)
+* Christian Robinson (Programmer Elite)
+* Frank MacDonald (CEO, posplus@gmail.com)
 * Stanton Dobson (CFO, sd08527@georgiasouthern.edu)
 
 # Project Description
