@@ -81,7 +81,7 @@ Research: Commercial designs for POS systems and proprietary business models. <b
 8-23-2018 <br/>
 Accomplished: Designed a schematic for our project's functional GUI interface.
 
-8-29-18\
+8-29-2018
 * Added issues for project milestones
 * Added Navigation Sidebar to Wiki
 * Created local repository clone
