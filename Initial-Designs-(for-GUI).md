@@ -2,7 +2,7 @@
 
 # Integrated Functionality
 (Our POS System is a sales and transaction tool, shift management system, and an inventory management system) 
-![](C:\Users\sd476\Dropbox\Camera Uploads\2018-08-28 18.42.58)
+[[C:\Users\sd476\Dropbox\Camera Uploads\2018-08-28 18.42.58]]
 # User-Restricted Features
 
 # Supplementary Widgets
