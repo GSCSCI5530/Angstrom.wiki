@@ -12,9 +12,11 @@
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.24.jpg]] <br/>
 *The options screen illustrates our user permissions system at work. One user has fewer accessible options than the other. User permissions are specific to the individual and by their position within the business*
 # Supplementary Widgets
-(Calculator tools, county tax updater ...)
-[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.43.jpg]]
+(In addition to being able to customize and add visual modular components within the POS system, the visual supplementary widgets can also be customized and added. Supplementary widgets are not restricted to providing the core functionality of the POS system and as such can be added arbitrarily. They are designed to address user needs that lie outside the basic function of the POS system. The number of available widgets is also not limited as are the modular components.)
+[[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.43.jpg]] <br/>
+*A calculator tool, a county tax updater, or a video call application are among many of the supplementary widgets that the user can integrate within POS-Plus*
 # Fully Customizable Visual Components
+(In an effort to provide individuality to POS-Plus's client base, we have made all of the individual module components fully visually customizable. Through the home screen, the customize feature makes the process of personalizing specific modules streamlined and intelligible.)  
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.50.jpg]]
 <br/>
 <br/>
