@@ -18,7 +18,7 @@
 # Fully Customizable Visual Components
 (In an effort to provide individuality to POS-Plus's client base, we have made all of the individual module components fully visually customizable. Through the home screen, the customize feature makes the process of personalizing specific modules streamlined and intelligible.)  
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/2018-08-28%2018.42.50.jpg]]<br/>
-*A prototype for the customize interface that is displayed on the homescreen.*
+*A prototype for the customize interface that is displayed on the homescreen*
 <br/>
 <br/>
 <br/>
