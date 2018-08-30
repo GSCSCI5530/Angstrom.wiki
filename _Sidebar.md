@@ -12,7 +12,6 @@
   * [[Supplementary Widgets|https://github.com/GSCSCI5530/Angstrom/wiki/Initial-Designs-(for-GUI)#supplementary-widgets]]
   * [[Fully Customizable Visual Components|https://github.com/GSCSCI5530/Angstrom/wiki/Initial-Designs-(for-GUI)#fully-customizable-visual-components]]
 * [[Design|https://github.com/GSCSCI5530/Angstrom/wiki/Design]]
-* [[Design]]
 # Logs
 [[Chris Robinson|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#christian-robinson]]\
 [[Stanton Dobson|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#stanton]]\
