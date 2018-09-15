@@ -31,8 +31,8 @@ POS-Plus will have a low key color scheme using the basic color palette to delin
 
 ## Admin Options Screen
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/POSPlus-Page-5-OptionsScreenAdmin.png]]
-### Figure 8: Admin Options Screen. Options available to an Admin
+### Figure 8: Admin Options Screen. Option selections available to an Admin
 
 ## User Options Screen
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/POSPlus-Page-5b-OptionsScreenUser.png]]
-### Figure 9: User Options Screen. Option selectrions available to all operators other than Admin
+### Figure 9: User Options Screen. Option selections available to all operators other than Admin
