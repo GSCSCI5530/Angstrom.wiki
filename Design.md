@@ -32,7 +32,7 @@ POS-Plus will have a low key color scheme using the basic color palette to delin
 
 ## Transaction Void Screen
 [[https://github.com/GSCSCI5530/Angstrom/blob/master/POSPlus-Page-4a-TransactionVoidScreen.png]]
-### Figure 7: Transaction Void Screen. Displays a list of transactions that have been voided and which operator voided the transactions on what date.
+#### Figure 7: Transaction Void Screen. Displays a list of transactions that have been voided and which operator voided the transactions on what date.
 
 
 ## Admin Options Screen
