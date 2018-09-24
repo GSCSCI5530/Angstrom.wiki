@@ -88,6 +88,10 @@ Accomplished: Designed a schematic for our project's functional GUI interface.
 * Added Navigation Sidebar to Wiki
 * Created local repository clone
 
+8-29-2018
+Created GitHub Milestones under Issues and closed issues that were created instead of milestones
+Created Issue for SRS Document
+
 ### Stanton
 8-18-2018 <br/>
 Research: Benefits of using MySQL and PHP in developing the web-based component to our project. <br/>
