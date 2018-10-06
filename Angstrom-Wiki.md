@@ -75,6 +75,9 @@ Accomplished: Designed a schematic for our project's functional GUI interface.
 
 
 ### Frank
+10-6-2018 <br/>
+GitHub Overhaul: Redoing GitHub with issues and milestones. <br/>
+
 8-16-2018 <br/>
 Research: Commercial designs for POS systems and proprietary business models. <br/>
 
