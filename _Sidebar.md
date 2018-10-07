@@ -15,6 +15,6 @@
 # Logs
 [[Chris Robinson|https://github.com/GSCSCI5530/Angstrom/wiki/Chris-Robinson-Personal-Log]]\
 [[Stanton Dobson|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#stanton]]\
-[[Frank MacDonald|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#frank]]\
+[[Frank MacDonald|https://github.com/GSCSCI5530/Angstrom/wiki/Frank-MacDonald-Personal-Log]]\
 [[Group Log|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#group-log]]
 
