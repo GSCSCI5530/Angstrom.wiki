@@ -62,54 +62,5 @@ A5: POS-Plus provides our clientele with a fully customizable and easily intelli
 Q6: "Why should I upgrade my business with a POS system in general?"<br/>
 A6: "POS systems eliminate the inefficiency of human-error from your business. If you, the customer, find yourself dissatisfied with the vulnerability to security or the time cost of managing transactions through paper records and manual calculations then a POS system is the logical upgrade. So longer do excessive time and effort need to be expended to managing and filing the physical records of your business's transactions or the organizing of your inventory. A POS system is a reliable alternative to the old way of running a business." 
 
-# Logs
 
-## Personal Logs
-
-### Christian Robinson
-8-18-18 <br/>
-Research: SQL integration in a Java program <br/>
-
-8-23-2018 <br/>
-Accomplished: Designed a schematic for our project's functional GUI interface.
-
-
-### Frank
-10-6-2018 <br/>
-GitHub Overhaul: Redoing GitHub with issues and milestones. <br/>
-
-8-16-2018 <br/>
-Research: Commercial designs for POS systems and proprietary business models. <br/>
-
-8-23-2018 <br/>
-Accomplished: Designed a schematic for our project's functional GUI interface.
-
-8-29-2018
-* Updated GSCSCI5530/Angstrom Front Page
-* Created Blank Project
-* Added issues for project milestones
-* Added Navigation Sidebar to Wiki
-* Created local repository clone
-
-8-29-2018
-Created GitHub Milestones under Issues and closed issues that were created instead of milestones
-Created Issue for SRS Document
-
-### Stanton
-8-18-2018 <br/>
-Research: Benefits of using MySQL and PHP in developing the web-based component to our project. <br/>
-
-8-23-2018 <br/>
-Accomplished: Finalized changes on our group's wiki page.
-
-## Group Log
-
-8-16-18 <br/>
-Meeting: Discussed project ideas. Created a group and group repository on Github. <br/>
-
-8-21-18 <br/>
-Meeting: Discussed project ideas.<br/>
-
-8-23-2018 <br/>
-Meeting: Discussed project ideas. Finished our group's wiki page.
 
