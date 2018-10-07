@@ -13,7 +13,7 @@
   * [[Fully Customizable Visual Components|https://github.com/GSCSCI5530/Angstrom/wiki/Initial-Designs-(for-GUI)#fully-customizable-visual-components]]
 * [[Design|https://github.com/GSCSCI5530/Angstrom/wiki/Design]]
 # Logs
-[[Chris Robinson|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#christian-robinson]]\
+[[Chris Robinson|https://github.com/GSCSCI5530/Angstrom/wiki/Chris-Robinson-Personal-Log]]\
 [[Stanton Dobson|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#stanton]]\
 [[Frank MacDonald|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#frank]]\
 [[Group Log|https://github.com/GSCSCI5530/Angstrom/wiki/Angstrom-wiki#group-log]]
