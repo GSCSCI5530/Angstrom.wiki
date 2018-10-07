@@ -1,8 +1,8 @@
 Welcome to the Angstrom wiki!
 
-* Christian Robinson (Programmer Elite)
-* Frank MacDonald (CEO, posplus@gmail.com)
-* Stanton Dobson (CFO, sd08527@georgiasouthern.edu)
+* Frank MacDonald (Team Captain, posplus@gmail.com)
+* Christian Robinson (Programming Lead)
+* Stanton Dobson (Documentation Lead, sd08527@georgiasouthern.edu)
 
 # Project Description
 POS-Plus frees up thousands of dollars of critical business start-up funds by by allowing the customer to easily import inventory. This circumvents the need for seller-side programming of the inventory system and will include standard POS functions as well as an inventory system module. The inventory system module will navigate the user through uploading an inventory via spreadsheet and will take that data, reformat it, and link to the database.
