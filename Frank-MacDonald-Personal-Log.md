@@ -1,3 +1,6 @@
+10-14-2016
+Overhauling shared SRS Google Doc; Developing Domain Model Diagram(DMD)
+
 10-6-2018 
 GitHub Overhaul: Redoing GitHub with issues and milestones. 
 
